@@ -1,0 +1,91 @@
+.recipe-table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.recipe-table th,
+.recipe-table td {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.recipe-table tbody tr:hover {
+  background-color: #f8fafc;
+  transform: scale(1.001);
+}
+
+.recipe-table tbody tr {
+  transition: all 0.2s ease;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Animation for drawer */
+.drawer-enter {
+  transform: translateX(100%);
+  opacity: 0;
+}
+
+.drawer-enter-active {
+  transform: translateX(0);
+  opacity: 1;
+  transition: all 0.3s ease-out;
+}
+
+.drawer-exit {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+.drawer-exit-active {
+  transform: translateX(100%);
+  opacity: 0;
+  transition: all 0.3s ease-in;
+}
+
+/* Loading animation */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Star rating hover effect */
+.star-rating:hover .star {
+  transform: scale(1.1);
+  transition: transform 0.2s ease;
+}
+
+/* Card hover effects */
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
